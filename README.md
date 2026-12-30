@@ -44,6 +44,22 @@ export KRILLION_LLM_MODEL="local-model"
 
 Pass `--no-llm` to force strictly offline lookups.
 
+## Firefox + geckodriver Assistant (Selenium, No Screenshots)
+
+Reads visible DOM selectors (`.prompt`, `input.ds-input`, `button.ds-dive-btn`) directly via Firefox + `geckodriver`.
+
+```bash
+# Create local venv and install Selenium extra
+python3 -m venv .venv
+.venv/bin/pip install -e ".[browser]"
+
+# Assist mode (watches prompts, prints top Deep Cut picks, fills input on choice)
+.venv/bin/krillion-deepcut-firefox --auto-fill-top
+
+# Practice mode auto-run (strictly limited to /unlimited or /archive)
+.venv/bin/krillion-deepcut-firefox --url https://krillion.io/unlimited/classic?game=1 --auto-practice
+```
+
 ## Running Tests
 
 ```bash

@@ -4,6 +4,7 @@ import unittest
 from pathlib import Path
 from unittest import mock
 
+from krillion_deepcut.browser_assistant import is_practice_url, run_assistant
 from krillion_deepcut.matcher import parse_prompt
 from krillion_deepcut.solver import DeepCutSolver
 
@@ -101,6 +102,15 @@ class SolverTests(unittest.TestCase):
         mocked.assert_called_once()
         self.assertEqual(results[0].answer, "Pirogue")
         self.assertEqual(results[0].source, "llm")
+
+
+class BrowserGuardTests(unittest.TestCase):
+    def test_practice_url_guard(self) -> None:
+        self.assertTrue(is_practice_url("https://krillion.io/unlimited/classic?game=1"))
+        self.assertTrue(is_practice_url("https://krillion.io/archive/160"))
+        self.assertFalse(is_practice_url("https://krillion.io/"))
+        self.assertFalse(is_practice_url("https://krillion.io/party"))
+        self.assertEqual(run_assistant(url="https://krillion.io/", auto_practice=True), 2)
 
 
 if __name__ == "__main__":

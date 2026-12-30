@@ -10,8 +10,12 @@ readme = "README.md"
 requires-python = ">=3.11"
 dependencies = []
 
+[project.optional-dependencies]
+browser = ["selenium>=4.25"]
+
 [project.scripts]
 krillion-deepcut = "krillion_deepcut.cli:main"
+krillion-deepcut-firefox = "krillion_deepcut.browser_assistant:main"
 
 [tool.setuptools.packages.find]
 where = ["src"]
