@@ -111,6 +111,7 @@ def fetch_countries() -> int:
                 "subregion": item.get("subregion", ""),
                 "population": pops.get(cca2, int(item.get("population") or 0)),
                 "landlocked": bool(item.get("landlocked", False)),
+                "independent": bool(item.get("independent", False)),
                 "capital": [c for c in item.get("capital", []) if isinstance(c, str) and _is_clean_ascii(c)],
             }
         )

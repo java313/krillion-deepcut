@@ -36,6 +36,7 @@ class PromptSpec:
     min_population: int | None = None
     region: str | None = None
     require_landlocked: bool = False
+    require_coastal: bool = False
     is_city: bool = False
     is_capital: bool = False
     is_country: bool = False
@@ -60,7 +61,10 @@ def parse_prompt(prompt: str) -> PromptSpec:
     is_city = any(tok in norm for tok in ("city or town", "name a city", "city that", "town that", "world city"))
     is_capital = "capital" in norm
     is_country = any(tok in norm for tok in ("name a country", "sovereign nation", "country that", "country in"))
-    require_landlocked = "landlocked" in norm
+    require_landlocked = "landlocked" in norm and "not landlocked" not in norm
+    require_coastal = any(
+        tok in norm for tok in ("coastline", "coastal", "not landlocked", "borders the ocean", "borders the sea")
+    )
 
     return PromptSpec(
         raw=cleaned,
@@ -70,6 +74,7 @@ def parse_prompt(prompt: str) -> PromptSpec:
         min_population=min_pop,
         region=region,
         require_landlocked=require_landlocked,
+        require_coastal=require_coastal,
         is_city=is_city,
         is_capital=is_capital,
         is_country=is_country,

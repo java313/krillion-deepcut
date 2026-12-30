@@ -150,6 +150,10 @@ class DeepCutSolver:
         for country in self.countries:
             if spec.require_landlocked and not country.get("landlocked"):
                 continue
+            if spec.require_coastal and country.get("landlocked"):
+                continue
+            if spec.is_country and not spec.is_capital and country.get("independent") is False:
+                continue
             if spec.region:
                 region = str(country.get("region", ""))
                 subregion = str(country.get("subregion", ""))
@@ -207,7 +211,9 @@ class DeepCutSolver:
 
         # Fall back to LLM when local datasets have too few strong matches
         if use_llm and len(ranked) < top_k:
-            for item in query_llm_candidates(prompt, top_k=top_k, config=llm_config):
+            llm_items = query_llm_candidates(prompt, top_k=top_k, config=llm_config)
+            # Assign slightly descending scores so Gemini's own rarity ordering is preserved
+            for idx, item in enumerate(llm_items):
                 ans = item["answer"]
                 if not _passes_letter_filters(ans, spec):
                     continue
@@ -215,8 +221,8 @@ class DeepCutSolver:
                 if key not in dedup:
                     cand = Candidate(
                         answer=ans,
-                        score=80,
-                        source="llm",
+                        score=max(60, 88 - idx),
+                        source=item.get("source", "llm"),
                         note=item["note"],
                     )
                     dedup[key] = cand

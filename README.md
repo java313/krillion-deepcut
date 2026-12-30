@@ -31,6 +31,17 @@ pip install -e .
 krillion-deepcut "Name a movie genre"
 ```
 
+## Gemini Fast Fallback (Recommended)
+
+Add your key to a gitignored `.env` file in the repo root:
+
+```env
+GEMINI_API_KEY=your_key_here
+KRILLION_GEMINI_MODEL=gemini-flash-lite-latest
+```
+
+`llm_fallback.py` automatically falls back across fast Flash-Lite models (`gemini-flash-lite-latest` → `gemini-3.5-flash-lite` → `gemini-3.1-flash-lite` → `gemini-2.5-flash`) on 404/429/5xx/timeouts so prompts stay snappy under the 25-second timer.
+
 ## Optional Local LLM (`llama.cpp`) Fallback
 
 If a prompt isn't covered by your local datasets, configure an OpenAI-compatible endpoint with environment variables:
@@ -56,8 +67,8 @@ python3 -m venv .venv
 # Assist mode (watches prompts, prints top Deep Cut picks, fills input on choice)
 .venv/bin/krillion-deepcut-firefox --auto-fill-top
 
-# Practice mode auto-run (strictly limited to /unlimited or /archive)
-.venv/bin/krillion-deepcut-firefox --url https://krillion.io/unlimited/classic?game=1 --auto-practice
+# Auto-run a full practice dive from open -> play -> stop at scores (keeps Firefox open)
+.venv/bin/krillion-deepcut-firefox --url https://krillion.io/unlimited/classic?game=1 --auto-practice --keep-open
 ```
 
 ## Running Tests

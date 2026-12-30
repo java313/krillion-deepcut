@@ -73,6 +73,7 @@ class SolverTests(unittest.TestCase):
                             "subregion": "Western Europe",
                             "population": 68_000_000,
                             "landlocked": False,
+                            "independent": True,
                             "capital": ["Paris"],
                         },
                         {
@@ -81,7 +82,17 @@ class SolverTests(unittest.TestCase):
                             "subregion": "Eastern Europe",
                             "population": 2_500_000,
                             "landlocked": True,
+                            "independent": True,
                             "capital": ["Chisinau"],
+                        },
+                        {
+                            "name": "Gibraltar",
+                            "region": "Europe",
+                            "subregion": "Southern Europe",
+                            "population": 34_000,
+                            "landlocked": False,
+                            "independent": False,
+                            "capital": ["Gibraltar"],
                         },
                     ]
                 ),
@@ -94,6 +105,9 @@ class SolverTests(unittest.TestCase):
 
             landlocked = solver.solve("Name a landlocked country in Europe", use_llm=False)
             self.assertEqual([c.answer for c in landlocked], ["Moldova", "Austria"])
+
+            coastal = solver.solve("Name a country with a coastline", use_llm=False)
+            self.assertEqual([c.answer for c in coastal], ["France"])
 
     def test_llm_fallback_used_when_local_empty(self) -> None:
         fake_llm = [{"answer": "Pirogue", "note": "Traditional dugout canoe"}]

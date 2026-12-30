@@ -20,7 +20,7 @@
       ]
     },
     "fruit_vegetable_red_purple": {
-      "keywords": ["red or purple", "purple fruit", "red fruit", "purple vegetable", "red vegetable", "fruit or vegetable"],
+      "keywords": ["red or purple", "purple fruit", "red fruit", "purple vegetable", "red vegetable"],
       "description": "Fruits and vegetables with unmistakably red or purple exteriors.",
       "avoid": ["apple", "strawberry", "tomato", "cherry", "grape", "plum", "eggplant", "beet", "onion", "radish", "pomegranate", "dragonfruit", "dragon fruit"],
       "candidates": [
@@ -125,8 +125,8 @@
       ]
     },
     "animal": {
-      "keywords": ["name an animal", "mammal", "bird", "reptile", "amphibian", "fish", "species", "creature"],
-      "description": "Real, recognizable yet obscure fauna across classes.",
+      "keywords": ["name an animal"],
+      "description": "Real, recognizable yet obscure fauna for generic animal prompts only (specific animal classes go to LLM).",
       "avoid": ["dog", "cat", "lion", "tiger", "elephant", "giraffe", "axolotl", "platypus", "narwhal", "quokka", "capybara", "pangolin", "okapi", "tardigrade", "aye-aye", "shoebill"],
       "candidates": [
         {"answer": "Saiga antelope", "score": 85, "note": "Critically unique steppe antelope."},
@@ -150,7 +150,7 @@
       ]
     },
     "musical_instrument": {
-      "keywords": ["musical instrument", "name an instrument", "instrument you play", "string instrument", "wind instrument", "percussion"],
+      "keywords": ["musical instrument", "name an instrument", "instrument you play"],
       "description": "Real acoustic and folk instruments rarely picked in trivia.",
       "avoid": ["guitar", "piano", "violin", "drums", "flute", "trumpet", "saxophone", "cello", "harp", "theremin", "didgeridoo", "hurdy-gurdy", "ukulele", "banjo", "oboe", "bassoon"],
       "candidates": [
