@@ -1,0 +1,211 @@
+{
+  "categories": {
+    "movie_genre": {
+      "keywords": ["movie genre", "film genre", "genre of movie", "genre of film", "cinema genre"],
+      "description": "Established but rarely named film genres (avoiding common picks and film-school clichés like noir/giallo).",
+      "avoid": ["action", "comedy", "horror", "drama", "thriller", "sci-fi", "romance", "noir", "neo-noir", "giallo", "western", "anime", "documentary", "heist", "slasher"],
+      "candidates": [
+        {"answer": "Swashbuckler", "score": 78, "note": "Classic adventure subgenre; widely recognized, rarely picked."},
+        {"answer": "Jidaigeki", "score": 88, "note": "Japanese period drama genre."},
+        {"answer": "Chanbara", "score": 92, "note": "Sword-fighting samurai cinema subgenre."},
+        {"answer": "Peplum", "score": 90, "note": "Historical/mythological sword-and-sandal epics."},
+        {"answer": "Poliziotteschi", "score": 94, "note": "Italian crime-action genre of the 1970s."},
+        {"answer": "Screwball comedy", "score": 76, "note": "Fast-talking 1930s-40s romantic comedy."},
+        {"answer": "Kitchen sink realism", "score": 90, "note": "British social-realist film movement."},
+        {"answer": "Tokusatsu", "score": 85, "note": "Japanese practical-effects live-action genre."},
+        {"answer": "Eurospy", "score": 91, "note": "1960s European spy cinema."},
+        {"answer": "Blaxploitation", "score": 75, "note": "1970s urban action/crime film movement."},
+        {"answer": "Wuxia", "score": 80, "note": "Chinese martial-arts fantasy genre."},
+        {"answer": "Ozploitation", "score": 89, "note": "Australian exploitation cinema."}
+      ]
+    },
+    "fruit_vegetable_red_purple": {
+      "keywords": ["red or purple", "purple fruit", "red fruit", "purple vegetable", "red vegetable", "fruit or vegetable"],
+      "description": "Fruits and vegetables with unmistakably red or purple exteriors.",
+      "avoid": ["apple", "strawberry", "tomato", "cherry", "grape", "plum", "eggplant", "beet", "onion", "radish", "pomegranate", "dragonfruit", "dragon fruit"],
+      "candidates": [
+        {"answer": "Tamarillo", "score": 78, "note": "Bright red/purple tree tomato."},
+        {"answer": "Jabuticaba", "score": 91, "note": "Dark purple Brazilian grape-like fruit."},
+        {"answer": "Radicchio", "score": 74, "note": "Deep purple-red chicory vegetable."},
+        {"answer": "Mangosteen", "score": 76, "note": "Deep purple rind tropical fruit."},
+        {"answer": "Rambutan", "score": 75, "note": "Spiky red tropical fruit."},
+        {"answer": "Damson", "score": 87, "note": "Small dark purple plum cultivar."},
+        {"answer": "Akebia", "score": 93, "note": "Purple-skinned Japanese vine fruit."},
+        {"answer": "Maqui berry", "score": 92, "note": "Deep purple Patagonian berry."},
+        {"answer": "Boysenberry", "score": 72, "note": "Dark reddish-purple hybrid berry."},
+        {"answer": "Salak", "score": 82, "note": "Reddish-brown snake fruit."},
+        {"answer": "Redcurrant", "score": 77, "note": "Translucent bright red berry."}
+      ]
+    },
+    "id_checking_job": {
+      "keywords": ["check people", "checks ids", "check ids", "checking ids", "verify identity", "id card"],
+      "description": "Occupations legally or operationally required to check identification.",
+      "avoid": ["bouncer", "bartender", "tsa", "police", "security guard", "cashier", "bank teller", "border patrol", "flight attendant", "notary", "receptionist", "doorman", "waiter"],
+      "candidates": [
+        {"answer": "Pawnbroker", "score": 80, "note": "Legally required to log seller IDs."},
+        {"answer": "Exam proctor", "score": 82, "note": "Verifies test-taker ID before standardized exams."},
+        {"answer": "Phlebotomist", "score": 86, "note": "Checks donor/patient ID at blood and plasma centers."},
+        {"answer": "Scrap metal dealer", "score": 92, "note": "Required by statute in many jurisdictions to record IDs."},
+        {"answer": "Marriage license clerk", "score": 89, "note": "Issues marriage licenses after ID verification."},
+        {"answer": "Bail bondsman", "score": 87, "note": "Verifies IDs for indemnitors and defendants."},
+        {"answer": "Escrow officer", "score": 91, "note": "Verifies identity during real estate closings."},
+        {"answer": "Firearms dealer", "score": 83, "note": "Mandatory government ID check for background checks."},
+        {"answer": "Process server", "score": 88, "note": "Confirms recipient identity when serving legal papers."},
+        {"answer": "Election judge", "score": 84, "note": "Checks voter identification at polling places."}
+      ]
+    },
+    "lie_down_object": {
+      "keywords": ["lie down on", "lay down on", "sleep on", "recline on"],
+      "description": "Furniture, beds, and tools specifically built for lying down on.",
+      "avoid": ["bed", "mattress", "couch", "sofa", "hammock", "stretcher", "gurney", "yoga mat", "cot", "futon", "sleeping bag", "recliner", "massage table", "coffin", "daybed"],
+      "candidates": [
+        {"answer": "Charpai", "score": 82, "note": "Traditional South Asian woven bed frame."},
+        {"answer": "Mechanic's creeper", "score": 89, "note": "Wheeled board built for lying beneath vehicles."},
+        {"answer": "Triclinium", "score": 91, "note": "Ancient Roman dining couch for reclining."},
+        {"answer": "Kline", "score": 93, "note": "Ancient Greek reclining couch."},
+        {"answer": "Inversion table", "score": 85, "note": "Back-therapy table for lying inverted."},
+        {"answer": "Chiropractic drop table", "score": 90, "note": "Segmented table for spinal adjustments."},
+        {"answer": "Recamier", "score": 92, "note": "Backless French reclining sofa with curved ends."},
+        {"answer": "Spine board", "score": 87, "note": "Rigid emergency medical backboard."},
+        {"answer": "Luge sled", "score": 88, "note": "Raced lying supine feet-first."},
+        {"answer": "Ondol", "score": 84, "note": "Korean underfloor heated sleeping platform."},
+        {"answer": "Divan", "score": 76, "note": "Low armless reclining couch."}
+      ]
+    },
+    "landlocked_subdivision": {
+      "keywords": ["landlocked country", "landlocked state", "landlocked province", "first-level subdivision", "landlocked"],
+      "description": "ASCII-clean, genuinely landlocked first-level administrative subdivisions.",
+      "avoid": ["switzerland", "austria", "bolivia", "paraguay", "nepal", "bhutan", "mongolia", "kazakhstan", "colorado", "utah", "wyoming", "kansas", "iowa", "liechtenstein", "luxembourg", "vatican", "lesotho", "eswatini", "san marino", "andorra"],
+      "candidates": [
+        {"answer": "Khakassia", "score": 92, "note": "Landlocked republic in southern Siberia, Russia."},
+        {"answer": "Udmurtia", "score": 93, "note": "Landlocked republic in European Russia."},
+        {"answer": "Mordovia", "score": 93, "note": "Landlocked republic in central European Russia."},
+        {"answer": "Podlaskie", "score": 90, "note": "Landlocked voivodeship in northeastern Poland."},
+        {"answer": "Opole", "score": 89, "note": "Landlocked voivodeship in southern Poland."},
+        {"answer": "Dornogovi", "score": 94, "note": "Landlocked province in southeastern Mongolia."},
+        {"answer": "Amnat Charoen", "score": 95, "note": "Landlocked province in northeastern Thailand."},
+        {"answer": "Nasarawa", "score": 91, "note": "Landlocked state in central Nigeria."},
+        {"answer": "Benishangul-Gumuz", "score": 94, "note": "Landlocked region in western Ethiopia."},
+        {"answer": "Harghita", "score": 93, "note": "Landlocked county in central Romania."},
+        {"answer": "Thuringia", "score": 80, "note": "Landlocked federal state of Germany."},
+        {"answer": "Vysocina", "score": 91, "note": "Landlocked region of the Czech Republic."},
+        {"answer": "Extremadura", "score": 82, "note": "Landlocked autonomous community in Spain."},
+        {"answer": "Tochigi", "score": 84, "note": "Landlocked prefecture of Japan."},
+        {"answer": "Gunma", "score": 85, "note": "Landlocked prefecture of Japan."},
+        {"answer": "Shiga", "score": 86, "note": "Landlocked prefecture of Japan."},
+        {"answer": "Akmola", "score": 90, "note": "Landlocked region of Kazakhstan."},
+        {"answer": "Kayah State", "score": 92, "note": "Landlocked state of Myanmar."}
+      ]
+    },
+    "city_fallback": {
+      "keywords": ["city or town", "name a city", "city that starts", "town that starts", "world city"],
+      "description": "Fallback ASCII-clean cities (15,000+ population). Fetch GeoNames cities15000 for 25,000+ entries.",
+      "avoid": ["london", "paris", "tokyo", "new york", "sydney", "seoul", "singapore", "san francisco", "seattle", "chicago", "boston", "miami", "berlin", "madrid", "rome", "dubai", "mumbai", "delhi", "shanghai", "beijing"],
+      "candidates": [
+        {"answer": "Siedlce", "score": 88, "note": "Poland (~75k residents), clean ASCII."},
+        {"answer": "Syzran", "score": 90, "note": "Russia (~165k residents)."},
+        {"answer": "Shumen", "score": 89, "note": "Bulgaria (~75k residents)."},
+        {"answer": "Schweinfurt", "score": 84, "note": "Germany (~54k residents)."},
+        {"answer": "Sittwe", "score": 91, "note": "Myanmar (~150k residents)."},
+        {"answer": "Srikakulam", "score": 90, "note": "India (~147k residents)."},
+        {"answer": "Skien", "score": 85, "note": "Norway (~55k residents)."},
+        {"answer": "Subotica", "score": 86, "note": "Serbia (~95k residents)."},
+        {"answer": "Solothurn", "score": 84, "note": "Switzerland (~17k residents)."},
+        {"answer": "Bydgoszcz", "score": 86, "note": "Poland (~330k residents)."},
+        {"answer": "Klaipeda", "score": 87, "note": "Lithuania (~155k residents)."},
+        {"answer": "Veszprem", "score": 89, "note": "Hungary (~55k residents)."},
+        {"answer": "Oujda", "score": 88, "note": "Morocco (~500k residents)."},
+        {"answer": "Chiclayo", "score": 86, "note": "Peru (~550k residents)."},
+        {"answer": "Quetzaltenango", "score": 90, "note": "Guatemala (~180k residents)."},
+        {"answer": "Timisoara", "score": 84, "note": "Romania (~250k residents)."},
+        {"answer": "Ljubljana", "score": 60, "note": "Slovenia capital (moderate rarity)."},
+        {"answer": "Nukus", "score": 92, "note": "Uzbekistan (~315k residents)."},
+        {"answer": "Daugavpils", "score": 89, "note": "Latvia (~78k residents)."},
+        {"answer": "Gaziantep", "score": 80, "note": "Turkey (~1.7M residents)."}
+      ]
+    },
+    "animal": {
+      "keywords": ["name an animal", "mammal", "bird", "reptile", "amphibian", "fish", "species", "creature"],
+      "description": "Real, recognizable yet obscure fauna across classes.",
+      "avoid": ["dog", "cat", "lion", "tiger", "elephant", "giraffe", "axolotl", "platypus", "narwhal", "quokka", "capybara", "pangolin", "okapi", "tardigrade", "aye-aye", "shoebill"],
+      "candidates": [
+        {"answer": "Saiga antelope", "score": 85, "note": "Critically unique steppe antelope."},
+        {"answer": "Binturong", "score": 84, "note": "Bearcat of Southeast Asia."},
+        {"answer": "Gobi jerboa", "score": 92, "note": "Long-eared desert hopping rodent of Central Asia."},
+        {"answer": "Fossa", "score": 82, "note": "Top predator of Madagascar."},
+        {"answer": "Numbat", "score": 86, "note": "Termite-eating Australian marsupial."},
+        {"answer": "Takin", "score": 90, "note": "Large Himalayan goat-antelope."},
+        {"answer": "Kinkajou", "score": 82, "note": "Nocturnal rainforest mammal."},
+        {"answer": "Markhor", "score": 88, "note": "Spiral-horned wild goat."},
+        {"answer": "Gerenuk", "score": 90, "note": "Long-necked East African antelope."},
+        {"answer": "Babirusa", "score": 91, "note": "Curved-tusk Indonesian wild pig."},
+        {"answer": "Solenodon", "score": 93, "note": "Venomous Caribbean insectivore."},
+        {"answer": "Desman", "score": 94, "note": "Semi-aquatic Russian/Pyrenean mole."},
+        {"answer": "Kakapo", "score": 83, "note": "Flightless nocturnal parrot of New Zealand."},
+        {"answer": "Gharial", "score": 86, "note": "Thin-snouted crocodilian of India/Nepal."},
+        {"answer": "Tuatara", "score": 87, "note": "Living fossil reptile of New Zealand."},
+        {"answer": "Caecilian", "score": 91, "note": "Limbless burrowing amphibian."},
+        {"answer": "Olm", "score": 92, "note": "Blind cave salamander of Europe."},
+        {"answer": "Coelacanth", "score": 81, "note": "Deep-sea lobe-finned fish."}
+      ]
+    },
+    "musical_instrument": {
+      "keywords": ["musical instrument", "name an instrument", "instrument you play", "string instrument", "wind instrument", "percussion"],
+      "description": "Real acoustic and folk instruments rarely picked in trivia.",
+      "avoid": ["guitar", "piano", "violin", "drums", "flute", "trumpet", "saxophone", "cello", "harp", "theremin", "didgeridoo", "hurdy-gurdy", "ukulele", "banjo", "oboe", "bassoon"],
+      "candidates": [
+        {"answer": "Nyckelharpa", "score": 92, "note": "Swedish keyed fiddle."},
+        {"answer": "Glass armonica", "score": 88, "note": "Invented by Benjamin Franklin."},
+        {"answer": "Kora", "score": 87, "note": "21-string West African bridge-harp."},
+        {"answer": "Balalaika", "score": 80, "note": "Triangular Russian string instrument."},
+        {"answer": "Oud", "score": 82, "note": "Pear-shaped fretless lute."},
+        {"answer": "Bandoneon", "score": 89, "note": "Tango concertina."},
+        {"answer": "Erhu", "score": 83, "note": "Two-stringed Chinese bowed spike fiddle."},
+        {"answer": "Chapman Stick", "score": 90, "note": "Tapped polyphonic fretboard instrument."},
+        {"answer": "Cimbalom", "score": 91, "note": "Hungarian concert hammered dulcimer."},
+        {"answer": "Crwth", "score": 94, "note": "Ancient Welsh bowed lyre."},
+        {"answer": "Hardanger fiddle", "score": 92, "note": "Norwegian fiddle with sympathetic strings."},
+        {"answer": "Shamisen", "score": 84, "note": "Three-stringed Japanese plucked lute."}
+      ]
+    },
+    "chemical_element": {
+      "keywords": ["chemical element", "periodic table", "name an element"],
+      "description": "Rarely named chemical elements (skipping obvious memes like bismuth/tungsten/osmium).",
+      "avoid": ["hydrogen", "helium", "oxygen", "carbon", "gold", "silver", "iron", "neon", "uranium", "bismuth", "tungsten", "osmium", "gallium", "mercury", "titanium", "francium", "astatine"],
+      "candidates": [
+        {"answer": "Praseodymium", "score": 92, "note": "Rare-earth lanthanide (Pr, 59)."},
+        {"answer": "Dysprosium", "score": 91, "note": "Rare-earth lanthanide (Dy, 66)."},
+        {"answer": "Holmium", "score": 90, "note": "Rare-earth lanthanide (Ho, 67)."},
+        {"answer": "Terbium", "score": 89, "note": "Rare-earth lanthanide (Tb, 65)."},
+        {"answer": "Thulium", "score": 90, "note": "Rare-earth lanthanide (Tm, 69)."},
+        {"answer": "Ytterbium", "score": 88, "note": "Rare-earth lanthanide (Yb, 70)."},
+        {"answer": "Samarium", "score": 89, "note": "Rare-earth lanthanide (Sm, 62)."},
+        {"answer": "Lutetium", "score": 91, "note": "Final lanthanide (Lu, 71)."},
+        {"answer": "Promethium", "score": 87, "note": "Radioactive lanthanide (Pm, 61)."},
+        {"answer": "Protactinium", "score": 93, "note": "Dense actinide (Pa, 91)."},
+        {"answer": "Rhenium", "score": 88, "note": "High-melting transition metal (Re, 75)."},
+        {"answer": "Hafnium", "score": 87, "note": "Transition metal (Hf, 72)."},
+        {"answer": "Niobium", "score": 86, "note": "Transition metal (Nb, 41)."}
+      ]
+    },
+    "country_fallback": {
+      "keywords": ["name a country", "sovereign nation", "country that starts", "country in"],
+      "description": "Fallback list of sovereign countries (fetch RestCountries for complete live list).",
+      "avoid": ["united states", "canada", "mexico", "france", "germany", "italy", "spain", "japan", "china", "india", "brazil", "australia", "russia", "united kingdom"],
+      "candidates": [
+        {"answer": "Kiribati", "score": 84, "note": "Pacific island nation."},
+        {"answer": "Sao Tome and Principe", "score": 88, "note": "Island nation in the Gulf of Guinea."},
+        {"answer": "Comoros", "score": 87, "note": "Indian Ocean archipelago."},
+        {"answer": "Suriname", "score": 82, "note": "Small South American nation."},
+        {"answer": "Timor-Leste", "score": 85, "note": "Southeast Asian nation."},
+        {"answer": "Tuvalu", "score": 84, "note": "Small Polynesian nation."},
+        {"answer": "Nauru", "score": 86, "note": "Micronesian island nation."},
+        {"answer": "Vanuatu", "score": 83, "note": "South Pacific nation."},
+        {"answer": "Burundi", "score": 80, "note": "East African nation."},
+        {"answer": "Djibouti", "score": 78, "note": "Horn of Africa nation."},
+        {"answer": "Tajikistan", "score": 81, "note": "Central Asian nation."},
+        {"answer": "Palau", "score": 85, "note": "Western Pacific island nation."}
+      ]
+    }
+  }
+}

@@ -1,0 +1,51 @@
+# krillion-deepcut
+
+Fast, zero-dependency Python CLI assistant that suggests rare, strictly valid **Deep Cut** answers for ocean-rarity trivia games like [Krillion](https://krillion.io/).
+
+It combines:
+1. **Curated rare-answer banks** (`data/curated_categories.json`) — ASCII-clean, real entries that avoid both obvious answers and internet-famous "too clever" clichés.
+2. **Public reference datasets** (`scripts/fetch_datasets.py`) — GeoNames `cities15000` (33k+ ASCII cities ranked toward the 30k–180k obscurity sweet spot) + `mledoze/countries` (GitHub) joined with GeoNames `countryInfo.txt` populations (sovereign nations, capitals, regions, landlocked status).
+3. **Optional LLM fallback** (`src/krillion_deepcut/llm_fallback.py`) — queries any OpenAI-compatible endpoint (e.g., a local `llama.cpp` server at `http://127.0.0.1:8080/v1/chat/completions`) when local datasets don't have enough matches.
+
+> **Fair play note:** This is an offline/CLI trivia helper for personal play and dataset exploration. It does **not** bypass CAPTCHAs, interact with private APIs, or bot public daily leaderboards.
+
+## Quick Start
+
+Requires Python 3.11+ (uses stdlib only — no pip packages needed).
+
+```bash
+# 1. Fetch public GeoNames + mledoze/countries datasets into data/fetched/
+python3 scripts/fetch_datasets.py
+
+# 2. Ask for a prompt (copy top result with --copy)
+PYTHONPATH=src python3 -m krillion_deepcut.cli "Name a city or town that starts with S (10,000+ residents)" --copy
+
+# 3. Or run interactively (REPL)
+PYTHONPATH=src python3 -m krillion_deepcut.cli --interactive
+```
+
+Optional editable install:
+
+```bash
+pip install -e .
+krillion-deepcut "Name a movie genre"
+```
+
+## Optional Local LLM (`llama.cpp`) Fallback
+
+If a prompt isn't covered by your local datasets, configure an OpenAI-compatible endpoint with environment variables:
+
+```bash
+export KRILLION_LLM_ENDPOINT="http://127.0.0.1:8080/v1/chat/completions"
+export KRILLION_LLM_MODEL="local-model"
+# Optional for hosted APIs:
+# export KRILLION_LLM_API_KEY="..."
+```
+
+Pass `--no-llm` to force strictly offline lookups.
+
+## Running Tests
+
+```bash
+PYTHONPATH=src python3 -m unittest discover -s tests -v
+```
